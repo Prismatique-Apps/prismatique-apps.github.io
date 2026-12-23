@@ -1,0 +1,35 @@
+{
+ "v": 1,
+ "applis": [
+  {
+   "id": "prismo",
+   "nom": "Prismo",
+   "sujet": "Immobilier",
+   "titre": "Bonne affaire ou pas ?",
+   "texte": "Rentabilité, crédit, budget travaux : vois les vrais chiffres avant d'acheter, puis suis ton chantier.",
+   "couleur": "cyan",
+   "paquet": "fr.prismatique.prismo",
+   "publie": false
+  },
+  {
+   "id": "prisme",
+   "nom": "Prisme",
+   "sujet": "Création d'entreprise",
+   "titre": "Quel statut pour te lancer ?",
+   "texte": "Réponds à quelques questions et compare micro-entreprise, EURL, SASU et les autres, avec le pour et le contre.",
+   "couleur": "violet",
+   "paquet": "fr.prismatique.prisme",
+   "publie": false
+  },
+  {
+   "id": "tiqueauto",
+   "nom": "TiqueAuto",
+   "sujet": "Entretien des véhicules",
+   "titre": "N'oublie plus un entretien.",
+   "texte": "Contrôle technique, vidange, pneus : TiqueAuto te prévient à temps et garde le carnet de tes véhicules.",
+   "couleur": "corail",
+   "paquet": "fr.prismatique.tiqueauto",
+   "publie": false
+  }
+ ]
+}
