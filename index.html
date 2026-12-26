@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prismatique</title>
+<meta name="description" content="Prismatique : des applis pour y voir clair. Immobilier, création d'entreprise, entretien des véhicules.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Sans:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0B1230);--ink:light-dark(#14213D,#EEF2FB);--mut:light-dark(#4A5878,#A9B6D3);--out:light-dark(#E3E8F4,#050817);--sel:light-dark(#5B3FE6,#B3A1FF);--selt:light-dark(#fff,#0B1230)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'IBM Plex Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+p{margin:0}
+:focus-visible{outline:3px solid var(--sel);outline-offset:3px}
+/* La page */
+.page{max-width:440px;margin:0 auto;background:var(--bg);overflow:hidden}
+.hero{background:#0B1230;color:#fff;padding:28px 22px 0}
+.hero .nom{font:800 19px 'Bricolage Grotesque',sans-serif;display:flex;align-items:center;gap:10px}
+.hero .nom svg{width:32px}
+.hero h1{font-size:min(44px,11.3vw);margin:26px 0 12px}
+.hero p{color:#C9D3EC;font-size:17px;max-width:34ch}
+.hero .rayons{display:block;width:calc(100% + 44px);margin:8px -22px 0}
+.trait{stroke-dasharray:1;stroke-dashoffset:0;animation:trace .9s cubic-bezier(.3,.7,.3,1) backwards}
+.t2{animation-delay:.55s}.t3{animation-delay:.68s}.t4{animation-delay:.81s}
+@keyframes trace{from{stroke-dashoffset:1}}
+@media(prefers-reduced-motion:reduce){.trait{animation:none}}
+.applis{display:grid}
+.appli{position:relative;padding:28px 22px 26px;overflow:hidden}
+.appli .tete{display:flex;align-items:center;gap:12px;font-weight:600}
+.appli .tete svg{width:54px;height:54px;flex:none;border-radius:13px;box-shadow:0 6px 16px rgba(11,18,48,.22)}
+.appli .tete b{display:block;font:800 21px/1.1 'Bricolage Grotesque',sans-serif}
+.appli h2{font-size:32px;margin:22px 0 10px;max-width:11em}
+.appli p{max-width:36ch}
+.appli .dessin{display:block;width:100%;height:112px;margin:18px 0 16px}
+.go{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:54px;border-radius:16px;font:600 17px 'IBM Plex Sans',sans-serif;text-decoration:none}
+.go svg{width:18px;height:18px}
+a.go{background:var(--b);color:var(--bt)}
+a.go.bord{background:none;color:inherit;border:2px solid currentColor}
+.essai{display:grid;gap:10px}
+span.go{border:2px solid currentColor}
+.cyan{background:#17C4F2;color:#0B1230;--b:#0B1230;--bt:#fff}
+.violet{background:#5B3FE6;color:#fff;--b:#fff;--bt:#2A1A8C}
+.nuit{background:#1B2A6B;color:#fff;--b:#fff;--bt:#1B2A6B}
+.corail{background:#FF6B78;color:#0B1230;--b:#0B1230;--bt:#fff}
+.but{padding:40px 22px 44px}
+.but h2{font-size:30px;margin-bottom:12px}
+.but>p{font-size:17px}
+.but dl{margin:26px 0 0;display:grid;gap:18px}
+.but dt{font:800 19px 'Bricolage Grotesque',sans-serif}
+.but dd{margin:2px 0 0;color:var(--mut)}
+.but small{display:block;margin-top:28px;color:var(--mut);font-size:14px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="tl" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#D9E5FF"/></linearGradient>
+<linearGradient id="r1"><stop offset="0" stop-color="#4CD8FF" stop-opacity=".2"/><stop offset="1" stop-color="#4CD8FF"/></linearGradient>
+<linearGradient id="r2" gradientUnits="userSpaceOnUse" x1="54" x2="92" y1="0" y2="0"><stop offset="0" stop-color="#9B80FF" stop-opacity=".2"/><stop offset="1" stop-color="#9B80FF"/></linearGradient>
+<linearGradient id="r3"><stop offset="0" stop-color="#FF7A90" stop-opacity=".2"/><stop offset="1" stop-color="#FF7A90"/></linearGradient>
+<linearGradient id="gl" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#BFD3FF" stop-opacity=".7"/></linearGradient>
+<linearGradient id="lgcy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5FE3FF"/><stop offset="1" stop-color="#0C86E6"/></linearGradient><linearGradient id="lgvi" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A48BFF"/><stop offset="1" stop-color="#5B3FE6"/></linearGradient><linearGradient id="lgco" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF8FA8"/><stop offset="1" stop-color="#FF5A5F"/></linearGradient>
+<g id="tri" fill="none" stroke-width="7" stroke-linejoin="round"><path d="M42 20 16 70H68Z" stroke="#17C4F2"/><path d="M46 23 20 73H72Z" stroke="#7A5CF5"/><path d="M50 26 24 76H76Z" stroke="#FF6B78"/></g>
+</defs></svg>
+
+<main class="page">
+<header class="hero">
+<div class="nom"><svg viewBox="8 12 76 72" aria-hidden="true"><use href="#tri"/></svg>Prismatique</div>
+<h1>Des applis pour y&nbsp;voir&nbsp;clair.</h1>
+<p>Acheter un bien, créer ton entreprise, entretenir ta voiture : à chaque projet, une appli qui t'accompagne.</p>
+<svg class="rayons" viewBox="0 0 440 210" aria-hidden="true" fill="none" stroke-linecap="round">
+<path class="trait" pathLength="1" d="M-6 92 192 78" stroke="#fff" stroke-width="5"/>
+<path class="trait t2" pathLength="1" d="M226 92 74 216" stroke="#17C4F2" stroke-width="12"/>
+<path class="trait t3" pathLength="1" d="M232 92 232 216" stroke="#7A5CF5" stroke-width="12"/>
+<path class="trait t4" pathLength="1" d="M238 92 390 216" stroke="#FF6B78" stroke-width="12"/>
+<path d="M232 14 286 112H178Z" fill="#DCE6FF" stroke="#fff" stroke-width="7" stroke-linejoin="round"/>
+<path d="M232 14 214 112H178Z" fill="#fff"/></svg>
+</header>
+<section class="applis" id="applis" aria-label="Nos applis"></section>
+<section class="but">
+<h2>Pourquoi Prismatique ?</h2>
+<p>Un crédit, un statut d'entreprise, un entretien à prévoir : ces sujets comptent, et ils sont souvent compliqués. Prismatique est né pour t'aider à les comprendre et t'accompagner pas à pas.</p>
+<dl>
+<div><dt>On explique</dt><dd>Des mots simples et des calculs détaillés.</dd></div>
+<div><dt>Tu décides</dt><dd>Nos applis t'éclairent, sans te juger ni choisir à ta place.</dd></div>
+<div><dt>Tes saisies restent chez toi</dt><dd>Ce que tu notes dans nos applis est gardé sur ton téléphone.</dd></div>
+</dl>
+<small>Nos applis informent et calculent. Elles ne remplacent pas un conseil professionnel.</small>
+</section>
+</main>
+
+<script>{
+/* Liste de secours : la vraie liste est gamme/liste.json. */
+const PLAY='https://play.google.com/store/apps/details?id=';
+const GAMME=[
+{id:'prismo',nom:'Prismo',sujet:'Immobilier',titre:'Bonne affaire ou pas ?',texte:"Rentabilité, crédit, budget travaux : vois les vrais chiffres avant d'acheter, puis suis ton chantier.",couleur:'cyan',paquet:'fr.prismatique.prismo'},
+{id:'prisme',nom:'Prisme',sujet:"Création d'entreprise",titre:'Quel statut pour te lancer ?',texte:'Réponds à quelques questions et compare micro-entreprise, EURL, SASU et les autres, avec le pour et le contre.',couleur:'violet',paquet:'fr.prismatique.prisme'},
+{id:'tiqueauto',nom:'TiqueAuto',sujet:'Entretien des véhicules',titre:"N'oublie plus un entretien.",texte:'Contrôle technique, vidange, pneus : TiqueAuto te prévient à temps et garde le carnet de tes véhicules.',couleur:'corail',paquet:'fr.prismatique.tiqueauto'}];
+/* Applis en test fermé : rejoindre le groupe, puis installer. Sans effet dès que publie vaut true. */
+const GROUPE='https://groups.google.com/g/prismo-testeurs';
+const TEST=['fr.prismatique.prismo','fr.prismatique.prisme'];
+const essai=p=>`<div class="essai"><p>Déjà disponible en version test sur Android. Utilise le même compte Google pour les deux étapes.</p><a class="go bord" href="${GROUPE}">1. Rejoindre le groupe de test</a><a class="go" href="https://play.google.com/apps/testing/${p}">2. Installer la version test</a></div>`;
+const cadre=x=>`<svg viewBox="0 0 96 96" aria-hidden="true"><rect width="96" height="96" fill="url(#tl)"/>${x}</svg>`;
+const LOGO={
+prismo:cadre('<path d="M4 33 32 30" stroke="#1B2A6B" stroke-opacity=".75" stroke-width="3" stroke-linecap="round"/><g fill="none" stroke-width="5" stroke-linecap="round"><path d="M54 30 92 16" stroke="url(#r1)"/><path d="M55 34H92" stroke="url(#r2)"/><path d="M54 38 92 52" stroke="url(#r3)"/></g><path d="M26 38 44 20 62 38V45C62 53 55 58 46 58H26Z" fill="url(#gl)"/><path d="M26 80V38L44 20 62 38V45C62 53 55 58 46 58H26" fill="none" stroke="#1B2A6B" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>'),
+prisme:cadre('<g fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" style="isolation:isolate"><path d="M24 76 V20 H42 A16 16 0 0 1 42 52 H24" stroke="url(#lgcy)" style="mix-blend-mode:multiply"/><path transform="translate(6 0)" d="M24 76 V20 H42 A16 16 0 0 1 42 52 H24" stroke="url(#lgvi)" style="mix-blend-mode:multiply"/><path transform="translate(12 0)" d="M24 76 V20 H42 A16 16 0 0 1 42 52 H24" stroke="url(#lgco)" style="mix-blend-mode:multiply"/></g>'),
+tiqueauto:`<svg viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" fill="#0B1230"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(-379.8 110.2) scale(0.44)"><path d="M116 232C180 217 232 206 285 185C370 140 440 112 510 95C600 73 690 64 780 65C870 66 940 88 1000 118C1070 152 1130 190 1190 212C1310 214 1440 240 1540 282C1600 308 1630 338 1636 385L1645 440Q1648 455 1634 461C1596 478 1552 488 1500 490H1487A150 150 0 1 0 1217 490H515A150 150 0 1 0 238 472C190 466 150 456 116 438C98 405 96 370 101 345C108 305 132 275 116 232Z" fill="#fff"/><path d="M556 184C588 140 632 113 677 104L698 189ZM724 190L703 101C775 93 848 95 900 110C958 128 1022 168 1074 207ZM318 186C390 145 442 130 516 114C500 134 488 152 466 163C430 180 370 188 318 186Z" fill="#0B1230"/><path d="M592 428C672 384 676 292 800 286H1172" stroke="#0B1230" stroke-width="26"/><path d="M1466 282C1498 314 1540 332 1592 338C1566 306 1520 285 1466 282Z" fill="#0B1230" stroke="#0B1230" stroke-width="5"/><path d="M1532 386L1556 424" stroke="#0B1230" stroke-width="26"/><circle cx="380" cy="425" r="100" stroke="#fff" stroke-width="40"/><circle cx="1352" cy="425" r="100" stroke="#fff" stroke-width="40"/></g><g stroke-width="26"><path d="M364 247.7L462 190" stroke="#17C4F2"/><path d="M366 262H470" stroke="#7B5CFF"/><path d="M364 276.3L462 334" stroke="#FF6B78"/></g></g></svg>`};
+const D=x=>`<svg class="dessin" viewBox="0 0 396 112" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">${x}</svg>`;
+const DESSIN={
+prismo:D('<path d="M4 109H392"/><path d="M28 109V52L76 12l48 40v57" fill="#fff"/><path d="M64 109V76h24v33"/><g fill="#0B1230" stroke="none"><rect x="176" y="78" width="34" height="31"/><rect x="226" y="60" width="34" height="49"/><rect x="276" y="40" width="34" height="69"/></g><rect x="326" y="14" width="34" height="95" fill="#fff" stroke="none"/>'),
+prisme:D('<path d="M4 56H96C150 56 150 16 204 16H300M96 56H300M96 56C150 56 150 96 204 96H300"/><circle cx="96" cy="56" r="11" fill="#5B3FE6"/><circle cx="316" cy="16" r="13" fill="#17C4F2"/><circle cx="316" cy="56" r="13" fill="#fff"/><circle cx="316" cy="96" r="13" fill="#FF6B78"/><path d="M350 56l10 10 20-24"/>'),
+tiqueauto:D('<path d="M4 109H392"/><path d="M62 94H44c-8 0-10-6-10-14 0-16 8-22 26-25l24-4 26-27c5-5 10-7 18-7h38c10 0 17 3 22 10l18 24c20 3 28 11 28 26 0 11-3 17-10 17h-10M96 94h84" fill="#fff"/><path d="M92 50h108M148 18v32"/><circle cx="79" cy="93" r="16" fill="#FF6B78"/><circle cx="198" cy="93" r="16" fill="#FF6B78"/><path d="M282 60l22 22 48-58" stroke-width="12"/>')};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const t=x=>typeof x==='string';
+const carte=a=>`<article class="appli ${['cyan','violet','corail','nuit'].includes(a.couleur)?a.couleur:'nuit'}"><div class="tete">${Object.hasOwn(LOGO,a.id)?LOGO[a.id]:''}<div><b>${esc(a.nom)}</b>${esc(a.sujet)}</div></div><h2>${esc(a.titre)}</h2><p>${esc(a.texte)}</p>${Object.hasOwn(DESSIN,a.id)?DESSIN[a.id]:'<br>'}${a.publie===true?`<a class="go" href="${esc(PLAY+a.paquet)}"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 1v16l13-8z" fill="currentColor"/></svg>Voir sur Google Play</a>`:TEST.includes(a.paquet)?essai(a.paquet):'<span class="go">Bientôt sur Google Play</span>'}</article>`;
+const rendre=l=>document.getElementById('applis').innerHTML=l.map(carte).join('');
+rendre(GAMME);
+fetch('gamme/liste.json').then(r=>r.json()).then(d=>{const l=d.applis.filter(a=>t(a.id)&&t(a.nom)&&/^fr\.prismatique\.[a-z0-9_.]+$/.test(a.paquet));if(l.length)rendre(l)}).catch(()=>{});
+}</script></body></html>
